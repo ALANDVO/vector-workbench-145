@@ -1,0 +1,16 @@
+{
+  "name": "nano-banana-parallax",
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "playwright": "^1.40.0",
+    "sharp": "^0.32.0"
+  },
+  "scripts": {
+    "install": "npm install && npx playwright install chromium",
+    "dev": "node scripts/index.js"
+  }
+}
